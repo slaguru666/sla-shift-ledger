@@ -3,6 +3,9 @@
   "title": "SLA Shift Ledger",
   "description": "Tracks SLA campaign day shifts, actor duty schedules, housing tiers, and weekly living-cost ledgers.",
   "version": "0.1.0",
+  "url": "https://github.com/slaguru666/sla-shift-ledger",
+  "manifest": "https://raw.githubusercontent.com/slaguru666/sla-shift-ledger/main/module.json",
+  "download": "https://github.com/slaguru666/sla-shift-ledger/releases/latest/download/sla-shift-ledger.zip",
   "compatibility": {
     "minimum": "13",
     "verified": "14",
